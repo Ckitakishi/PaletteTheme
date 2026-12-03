@@ -2,6 +2,11 @@
 @plugin "@tailwindcss/typography";
 @config "./tailwind.config.js";
 
+@theme {
+  --font-sans: ui-sans-serif, system-ui, sans-serif, "Apple Color Emoji",
+    "Segoe UI Emoji", "Segoe UI Symbol", "Noto Color Emoji";
+}
+
 @layer base {
   body {
     @apply font-sans;

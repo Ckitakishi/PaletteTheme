@@ -50,6 +50,12 @@ module.exports = {
             },
           },
         },
+        zinc: {
+          css: {
+            // Keep the theme's original flat appearance for keyboard shortcuts.
+            "--tw-prose-kbd-shadows": "transparent",
+          },
+        },
         invert: {
           css: {
             pre: {
