@@ -1,10 +1,15 @@
 {
   "devDependencies": {
-    "tailwindcss": "^4.2.4"
+    "tailwindcss": "^4.3.5"
   },
   "dependencies": {
-    "@tailwindcss/cli": "^4.2.4",
-    "@tailwindcss/typography": "^0.5.19"
+    "@tailwindcss/cli": "^4.3.5",
+    "@tailwindcss/typography": "^0.5.20"
+  },
+  "overrides": {
+    "@tailwindcss/typography": {
+      "postcss-selector-parser": "6.1.6"
+    }
   },
   "engines": {
     "node": ">=20"
